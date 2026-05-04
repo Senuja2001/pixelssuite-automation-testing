@@ -1,0 +1,4 @@
+{
+  "using": "xpath",
+  "value": "./option[. = \"Sinhala\"]|./option[normalize-space(text()) = \"Sinhala\"]|./optgroup/option[. = \"Sinhala\"]|./optgroup/option[normalize-space(text()) = \"Sinhala\"]"
+}

@@ -1,0 +1,4 @@
+{
+  "using": "xpath",
+  "value": "./option[normalize-space(@value) = \"webp\"]|./optgroup/option[normalize-space(@value) = \"webp\"]"
+}

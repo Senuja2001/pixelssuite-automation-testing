@@ -1,0 +1,2 @@
+element not interactable: WebDriverError: element not interactable
+  (Session info: chrome=147.0.7727.56) when running "element/f.EE9ABBEA85EB7CE0F6E45F26E9C62AE5.d.0AAAA34FBE5752E318131A6D42B529F3.e.10/clear" with method "POST"

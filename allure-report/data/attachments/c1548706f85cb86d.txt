@@ -1,0 +1,2 @@
+element click intercepted: WebDriverError: element click intercepted: Element <button class="inline-flex items-center justify-center px-3 py-2 rounded-md text-sm transition-colors select-none bg-slate-100 text-slate-700 hover:bg-slate-200 ">...</button> is not clickable at point (760, 33). Other element would receive the click: <button class="px-2 py-1 text-slate-600 hover:text-slate-900">...</button>
+  (Session info: chrome=147.0.7727.56) when running "element/f.6AF9C5D2EAB6C0668E76BCF631EE8F66.d.3B303EFD38D66370AA3A72A1B321E103.e.49/click" with method "POST"
